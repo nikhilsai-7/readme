@@ -9,7 +9,7 @@
 ## 📌 TL;DR
 ShieldRide is an AI-powered, zero-touch parametric insurance SDK designed specifically for India’s Q-Commerce delivery partners (Zepto, Blinkit, Swiggy Instamart). Moving beyond flawed linear indemnity, ShieldRide utilizes a "Step-Function" payout model to protect the rider's most critical asset: their **Milestone Progress**. 
 
-Funded via a frictionless "Dynamic Wallet Sachet" and secured by hardware-level Sensor Fusion AI, ShieldRide provides immediate financial protection against external micro-disruptions.
+Funded via a frictionless "Dynamic Wallet Sachet" and secured by hardware-level Sensor Fusion AI and multilingual algorithmic explainability, ShieldRide provides immediate financial protection against external micro-disruptions.
 
 *Note: This platform strictly covers Loss of Income. It excludes health, vehicle, or accident coverage per hackathon constraints.*
 
@@ -70,8 +70,18 @@ Basic OS-level checks (`isFromMockProvider`) are obsolete against syndicates usi
 
 ---
 
-## 6. Proposed Tech Stack (Phase 2 Roadmap)
+## 6. Platform Workflow, Explainability & Tech Stack
+Designed as a Mobile-First SDK embedded directly into the Q-Commerce app.
+
+### The Zero-Touch Workflow & Agentic Explainability
+1. **Active Monitoring:** The SDK silently pings the backend event bus with encrypted telemetry.
+2. **Disruption & AI Check:** The API registers a threshold breach; the backend executes sub-second Sensor Fusion and GNN validation.
+3. **Instant Action & LLM Explainability:** * *If Approved:* The parametric smart contract automatically credits the rider's wallet.
+    * *If Denied (Algorithmic Transparency):* To build trust within the gig workforce, a lightweight Multilingual LLM Agent translates the raw API logs into a localized push notification explaining the deterministic reason. *(e.g., "Claim Denied: The rainfall in your operational zone was 12mm/hr. The payout threshold is 15mm/hr.")*
+
+### Proposed Tech Stack (Phase 2 Roadmap)
 * **Frontend (Mobile SDK):** React Native (Required for accessing native Android/iOS IMU telemetry for Sensor Fusion).
 * **Backend & Event Bus:** Python (FastAPI) for high-frequency telematics polling.
 * **AI/ML:** Scikit-learn (Tweedie GLM Pricing) & PyTorch (Sensor Fusion LSTM & GNN Syndicate Detection).
+* **Explainability Agent:** Lightweight LLM (e.g., Llama-3 8B) for on-the-fly multilingual translation of API trigger logs.
 * **APIs:** Tomorrow.io (Weather), MapmyIndia (Traffic), Cloudflare (Outages), Razorpay Sandbox (Payments).
